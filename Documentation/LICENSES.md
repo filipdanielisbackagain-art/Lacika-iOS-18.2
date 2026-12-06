@@ -15,9 +15,13 @@ Do not apply one blanket license to every file in this repository. Different com
 | Component | Source | License status |
 |---|---|---|
 | Apple XNU | https://github.com/apple-oss-distributions/xnu | APSL 2.0; verify exact source revision and notices |
-| HakiOS | https://github.com/oosexgang/hakios-xnu-kernel | Audit upstream NOTICE, LICENSE files, file headers, and third-party table before reuse |
+| HakiOS XNU reference | https://github.com/oosexgang/hakios-xnu-kernel (audited 2026-12-06) | Current upstream XNU base: `xnu-12377.121.6`, commit `ac9718fb1af618d5ce8678d0dc6e8a58f252216f`; verify again before each comparison |
 | Moto G60 device data | Target device / applicable Motorola sources | TO VERIFY per file and origin |
+
+## HakiOS license distinctions
+
+The audited HakiOS repository distinguishes its own MIT-licensed work from XNU-derived patches/files under APSL 2.0 and from separately licensed third-party components. Its `NOTICE.md`, `THIRD_PARTY_LICENSES.md`, `COMPLIANCE.md`, and individual file headers must be checked before any file is copied or adapted. Do not apply MIT to XNU-derived work, and do not assume every HakiOS file has the same license.
 
 ## Imported components
 
-No third-party source files have been imported into this repository yet. Add entries here before the first import.
+No third-party source files have been imported into this repository yet. The XNU tag above is a recorded source baseline only. Add entries here before the first import.
