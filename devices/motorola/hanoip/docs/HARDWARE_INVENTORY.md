@@ -7,14 +7,19 @@ Values below are recorded from the user's Moto G60 running Android 12. "Reported
 | Device codename | `hanoip` | `getprop ro.product.device` |
 | Marketing model | `moto g(60)` | `getprop ro.product.model` |
 | Android build | Android 12, build fingerprint recorded in the capture log | `getprop ro.build.fingerprint` |
-| Qualcomm platform property | `sm6150` (reported property; exact silicon identity still requires corroboration) | `getprop ro.board.platform` |
+| Qualcomm platform property | `sm6150` (Android board-platform property) | `getprop ro.board.platform` |
+| SoC model property | `SM7150` | `getprop ro.soc.model` |
+| SoC family | `Snapdragon` | `/sys/devices/soc0/family` |
+| SoC machine identifier | `SDMMAGPIE` | `/sys/devices/soc0/machine` |
+| SoC ID / revision | `365` / `1.0` | `/sys/devices/soc0/soc_id`, `/sys/devices/soc0/revision` |
 | Hardware family property | `qcom` | `getprop ro.boot.hardware` |
 | CPU architecture | AArch64 / ARMv8-A | `/proc/cpuinfo` |
 | CPU implementer / part | `0x51` / `0x805` | `/proc/cpuinfo` |
-| CPU count / topology | Pending; command output was truncated to the first 35 lines | Full CPU topology capture required |
+| CPU count | 8 CPUs; possible, present, and online are all `0-7` | `/sys/devices/system/cpu/{possible,present,online}` |
+| CPU cluster topology | Pending | Per-CPU topology sysfs files |
 | RAM | `MemTotal: 5779244 kB`; `MemAvailable: 2622136 kB` at capture time | `/proc/meminfo` |
 | Device-tree directory | `/sys/firmware/devicetree/base` exists; direct file reads were denied in Termux | `ls -ld /proc/device-tree /sys/firmware/devicetree/base` |
-| Device-tree model / compatible | Pending; access check failed from Termux | `/proc/device-tree/model`, `compatible` |
+| Device-tree model / compatible | Pending; directory exists but access is denied by Android permissions | `/sys/firmware/devicetree/base/{model,compatible}` |
 | Kernel command line | Pending; permission denied | `/proc/cmdline` |
 | RAM reserved regions | Pending | Device tree / boot log |
 | PSCI, GIC, timers | Pending | Device tree / boot log |
@@ -30,7 +35,8 @@ Values below are recorded from the user's Moto G60 running Android 12. "Reported
 - Android release: 12
 - Build fingerprint: `motorola/hanoip_retailenq/hanoip:12/S2RIS32.32-20-9-9-2-3/f495e7-429de:user/release-keys`
 - Collection environment: Termux, non-root access
-- Limitations: `/proc/cmdline` was not readable; the device-tree directory exists but model/compatible reads were not available to the Termux process. CPU output was limited by `head -35`.
+- Additional capture: SoC family `Snapdragon`, machine `SDMMAGPIE`, SoC ID `365`, revision `1.0`; Android property `ro.soc.model=SM7150`; CPU possible/present/online all `0-7`.
+- Limitations: `/proc/cmdline` was not readable; device-tree directory listing and model/compatible reads were denied to Termux by Android permissions. Exact CPU cluster topology remains pending.
 
 ## Collection rules
 
