@@ -1,55 +1,58 @@
-# Prerequisites
-*.d
-
-# Object files
+# Build outputs
+build/
+out/
+dist/
 *.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
 *.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
 *.so
-*.so.*
 *.dylib
+*.elf
+*.bin
+*.img
+*.iso
+*.dtb
+*.dtbo
+*.map
+*.sym
+*.log
 
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
+# Kernel and toolchain intermediates
+*.mod
+*.mod.c
+*.ko
 *.cmd
-.tmp_versions/
-modules.order
+.*.cmd
 Module.symvers
-Mkfile.old
-dkms.conf
+modules.order
+*.tmp
+.cache/
 
-# debug information files
-*.dwo
+# Generated configuration
+.config
+.config.old
+compile_commands.json
+
+# Host development
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local device dumps and proprietary material
+local/
+private/
+firmware-dumps/
+ipsw/
+*.ipsw
+*.dmg
+*.dyld*
