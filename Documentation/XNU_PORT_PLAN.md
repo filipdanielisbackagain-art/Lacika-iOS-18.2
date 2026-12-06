@@ -11,6 +11,8 @@ This plan is based on an audit of the current HakiOS kernel repository on 2026-1
 - HakiOS's current generic ARM64 build configuration selects `ARM64`, `BCM2837`, and plain `arm64` (not `arm64e`).
 - HakiOS documents a QEMU path and a separate phone-porting path.
 
+The full source-layout mapping and Lacika directory plan is in [HAKIOS_SOURCE_LAYOUT.md](HAKIOS_SOURCE_LAYOUT.md). The device-specific staged plan is in [PORTING_STRATEGY.md](../devices/motorola/hanoip/PORTING_STRATEGY.md).
+
 ## What this means for hanoip
 
 The Moto G60 is not the Raspberry Pi 3 and is not the POCO X5 Pro. The HakiOS `BCM2837` machine configuration is a build starting point used by that project; it does not supply Moto G60 hardware support. The Moto G60's own device tree and hardware evidence must determine the board data and driver requirements.
