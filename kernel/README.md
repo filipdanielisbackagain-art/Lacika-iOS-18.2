@@ -15,6 +15,10 @@ See [UPSTREAM](UPSTREAM). The initial reference is the exact XNU tag and commit 
 
 Do not silently update this pin. A future version change must be reviewed, rebuilt, and recorded as a deliberate project decision.
 
+## HakiOS layout mapping
+
+See [Documentation/HAKIOS_SOURCE_LAYOUT.md](../Documentation/HAKIOS_SOURCE_LAYOUT.md) for the audited source map and the planned Lacika directory boundaries. Keep XNU patches, new XNU overlay files, the loader, shared drivers, SoC data, board data, Darwin image tools, and project-owned userspace as separate responsibilities.
+
 ## How we will adapt it
 
 We will keep upstream source separate from our own work. The intended organization is:
