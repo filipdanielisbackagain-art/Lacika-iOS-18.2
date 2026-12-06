@@ -12,13 +12,15 @@ This directory is reserved for the Moto G60 platform adaptation.
 - GPU: Adreno 618
 - Android baseline reported by project owner: Android 12
 
-These are starting identifiers, not a complete hardware description. Confirm the exact board, memory map, peripherals, and firmware versions from the target device before writing platform code.
+These are starting identifiers, not a complete hardware description. The SoC family label is provisional until the live device tree's compatible strings and matching vendor sources confirm it. Confirm the exact board, memory map, peripherals, and firmware versions from the target device before writing platform code.
 
 ## Planned contents
 - `config/` — device-specific build configuration.
 - `dts/` — reviewed device-tree sources or project-specific adaptations.
 - `drivers/` — hanoip-specific driver glue and platform drivers.
 - `docs/` — hardware inventory, boot flow, and test results.
+
+See [PORTING_STRATEGY.md](PORTING_STRATEGY.md) for the HakiOS-inspired common/SoC/board split and staged bring-up plan.
 
 ## Current state
 
