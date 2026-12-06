@@ -1,0 +1,7 @@
+# Initial XNU baseline selected from the current HakiOS kernel reference.
+# This is a source reference only; it is not yet a Moto G60-compatible kernel.
+UPSTREAM_URL=https://github.com/apple-oss-distributions/xnu.git
+UPSTREAM_TAG=xnu-12377.121.6
+UPSTREAM_COMMIT=ac9718fb1af618d5ce8678d0dc6e8a58f252216f
+REFERENCE_PROJECT=https://github.com/oosexgang/hakios-xnu-kernel
+REFERENCE_REVISION=main-at-audit-2026-12-06
