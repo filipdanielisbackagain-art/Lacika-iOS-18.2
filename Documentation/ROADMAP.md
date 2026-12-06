@@ -4,10 +4,12 @@ This roadmap tracks verified work. A checked item means the work has been comple
 
 ## Phase 0 — Repository and source audit
 - [x] Create the project repository.
-- [ ] Identify the exact HakiOS upstream repository and pinned revision.
-- [ ] Read its architecture, device-porting, build, and compliance documentation.
-- [ ] Record the XNU base revision and all applicable licenses.
+- [x] Identify the exact HakiOS upstream repository and pinned XNU revision.
+- [x] Read its architecture, device-porting, and build documentation; compliance review remains in progress.
+- [x] Record the XNU base tag and commit; complete file-by-file license review before importing code.
 - [ ] Decide which HakiOS components can be reused and which must be independently adapted.
+
+See [Documentation/XNU_PORT_PLAN.md](XNU_PORT_PLAN.md) and [kernel/README.md](../kernel/README.md) for the XNU baseline and adaptation milestones.
 
 ## Phase 1 — Moto G60 hardware inventory
 - [ ] Record the exact model and board revision.
