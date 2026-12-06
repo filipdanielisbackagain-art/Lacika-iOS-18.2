@@ -7,9 +7,11 @@ This roadmap tracks verified work. A checked item means the work has been comple
 - [x] Identify the exact HakiOS upstream repository and pinned XNU revision.
 - [x] Read its architecture, device-porting, and build documentation; compliance review remains in progress.
 - [x] Record the XNU base tag and commit; complete file-by-file license review before importing code.
-- [ ] Decide which HakiOS components can be reused and which must be independently adapted.
+- [x] Map HakiOS source responsibilities to the planned Lacika repository layout.
+- [x] Define common/SoC/board boundaries and a staged hanoip adaptation strategy.
+- [ ] Decide which individual HakiOS components can be reused after file-level license and compatibility review.
 
-See [Documentation/XNU_PORT_PLAN.md](XNU_PORT_PLAN.md) and [kernel/README.md](../kernel/README.md) for the XNU baseline and adaptation milestones.
+See [Documentation/XNU_PORT_PLAN.md](XNU_PORT_PLAN.md), [Documentation/HAKIOS_SOURCE_LAYOUT.md](HAKIOS_SOURCE_LAYOUT.md), [kernel/README.md](../kernel/README.md), and [devices/motorola/hanoip/PORTING_STRATEGY.md](../devices/motorola/hanoip/PORTING_STRATEGY.md) for the XNU baseline, source map, and device adaptation strategy.
 
 ## Phase 1 — Moto G60 hardware inventory
 - [ ] Record the exact model and board revision.
