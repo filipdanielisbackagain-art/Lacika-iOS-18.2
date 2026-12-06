@@ -19,8 +19,30 @@ This repository is a research and device-porting workspace. It is **not yet a bo
 | CPU architecture | ARM64 |
 | GPU | Qualcomm Adreno 618 |
 | Existing platform | Android 12 |
+| Bootloader | Unlocked (reported by project owner) |
 
 Hardware details must be verified against the device's own device tree, boot logs, and firmware before implementing drivers.
+
+## Requirements
+
+### For source research and QEMU development
+
+- A Linux development environment (a Linux PC or a suitable Linux virtual machine is recommended).
+- Git for retrieving and tracking source code.
+- A supported ARM64 cross-compilation toolchain; the exact compiler version will be pinned after the HakiOS/XNU build audit.
+- Build utilities such as Make and Python 3; additional dependencies will be documented after the build system is confirmed.
+- Enough free disk space for source trees, toolchains, build outputs, and logs. A full kernel development checkout can be large.
+- QEMU for initial testing where the selected XNU configuration supports it.
+
+### For future Moto G60 device testing
+
+- Motorola Moto G60 (`hanoip`, XT2135-2) with an unlocked bootloader (the project owner reports this requirement is already met).
+- A computer with working ADB and Fastboot tools.
+- A reliable USB data cable and USB debugging enabled when Android is running.
+- A verified stock firmware package and a tested recovery method kept available before any device experiment.
+- A complete backup of important personal data.
+
+**Important:** an unlocked bootloader is not proof that an experimental kernel is compatible. Do not flash project builds to boot, vendor_boot, recovery, or other partitions. Device testing is not part of the current phase; begin with source analysis and QEMU. Any future device test needs a verified, non-destructive boot method and a recovery plan.
 
 ## Development principles
 
